@@ -1,0 +1,30 @@
+<!DOCTYPE html><html lang="en"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="assets/styles-Bg0VKfJ3.css" data-precedence="default"/><title>Can we talk as friends? 🥺</title><meta name="author" content="Cuteweb"/><meta property="og:title" content="Cuteweb App"/><meta property="og:description" content="A website generator that creates interactive landing pages with animated buttons and custom text."/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary"/><meta name="twitter:site" content="@Cuteweb"/><meta name="twitter:title" content="Cuteweb App"/><meta name="twitter:description" content="A website generator that creates interactive landing pages with animated buttons and custom text."/><meta property="og:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/794dc82b-9f62-4f4b-a7d7-d7c7fb491f84/id-preview-30e151cf--ebc16042-b5be-4a2d-8394-4494625cbdb5.cuteweb.app-1778172414830.png"/><meta name="twitter:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/794dc82b-9f62-4f4b-a7d7-d7c7fb491f84/id-preview-30e151cf--ebc16042-b5be-4a2d-8394-4494625cbdb5.cuteweb.app-1778172414830.png"/><meta name="description" content="A stranger says hi — wanna chat?"/><link rel="modulepreload" href="assets/index-3FtmetzH.js"/><link rel="modulepreload" href="assets/index-B9-pXcDt.js"/><link rel="modulepreload" href="assets/bear-BLn4HjCN.js"/>
+<script>
+	// Don't show the lovable-badge if the page is in an iframe or if it's being rendered by puppeteer (screenshot service)
+	if (window.self !== window.top || navigator.userAgent.includes('puppeteer')) {
+		// the page is in an iframe
+		var badge = document.getElementById('lovable-badge');
+		if (badge) {
+			badge.style.display = 'none';
+		}
+	}
+
+	// Add click event listener to close button with animation
+	var closeButton = document.getElementById('lovable-badge-close');
+	if (closeButton) {
+		closeButton.addEventListener('click', function(event) {
+			event.preventDefault();
+			event.stopPropagation();
+			var badge = document.getElementById('lovable-badge');
+			if (badge) {
+				badge.classList.add('closing');
+				setTimeout(function() {
+					if (badge) {
+						badge.style.display = 'none';
+					}
+				}, 240);
+			}
+		});
+	}
+</script>
+</body></html>
